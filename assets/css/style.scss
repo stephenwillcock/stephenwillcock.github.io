@@ -11,7 +11,12 @@ header {
   border-bottom-color: $amber;
 }
 
-// No "./" prompt before the site title
+// No "./" prompt before the site title, and the title aligned with the
+// subtitle (the theme pulls it 40px left so the prompt hangs outside)
+header h1 {
+  margin-left: 0;
+}
+
 header h1:before {
   content: none;
 }

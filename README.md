@@ -20,6 +20,7 @@ Outside work I design and build 8-bit computers, and write about them as [Painfu
 ## Certinia
 
 - [Q&A: Stephen Willcock talks Apex Log Analyzer and making developers' lives easier](certinia-apex-log-analyzer-qa.md), 2021
+- [From Visualforce to Lightning: the FinancialForce journey of innovation on Salesforce](certinia-visualforce-to-lightning.md), 2020
 - [Employee Spotlight: Stephen Willcock chats development innovation, the Salesforce platform, and having his dream job](certinia-employee-spotlight.md), 2018
 
 ## Salesforce development
